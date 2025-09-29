@@ -1,0 +1,24 @@
+<div style="margin-top: 50px;">
+  <h3 style="color:white;">Leave a Remark</h3>
+  <textarea id="remark" rows="4" placeholder="Type your feedback here..." style="width: 100%; padding: 10px;"></textarea>
+  <button onclick="submitRemark()">Submit</button>
+</div>
+<section id="feedback">
+  <h2>Leave a Remark</h2>
+  <textarea id="remark" rows="5" placeholder="Your comment..."></textarea>
+  <button onclick="sendRemark()">Submit</button>
+</section>
+<script>
+  function submitRemark() {
+    const remark = document.getElementById("remark").value;
+    fetch("http://localhost:3000/api/remark", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ remark })
+    })
+    .then(() => {
+      alert("Thank you for your feedback!");
+      document.getElementById("remark").value = "";
+    });
+  }
+</script>

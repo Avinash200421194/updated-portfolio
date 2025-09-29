@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Avinash R - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+
+  <style>
+    .form-section {
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 2px solid #e3e3e3;
+      border-radius: 10px;
+      background-color: #fdfdfd;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .form-box {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .form-box input,
+    .form-box textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      resize: vertical;
+    }
+    .form-box button {
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .form-box button:hover {
+      background-color: #0056b3;
+    }
+    .form-section h2 {
+      text-align: center;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg bg1"></div>
+  <div class="bg bg2"></div>
+  <div class="bg bg3"></div>
+
+  <nav>
+    <a href="#profile" data-nav="profile">Profile</a>
+    <a href="#skills" data-nav="skills">Skills</a>
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+
+  <header>
+    <div class="hero">
+      <h1 class="title">AVINASH R</h1>
+      <p class="subtitle">Student</p>
+      <div class="btns">
+        <a href="https://github.com/Avinash200421194" target="_blank" class="btn btn1">GitHub Profile</a>
+        <a href="#contact" class="btn btn2">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="projects" class="sec">
+    <div style="text-align:center;margin-bottom:3rem">
+      <h2 class="st">Featured Projects</h2>
+      <p class="sb">Here are some of my recent projects that show my skills and love for development</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3 class="ct">Podcast App (Android)</h3>
+        <p class="cd">An Android app to stream and manage podcasts with modern UI/UX.</p>
+        <div class="tech">
+          <span class="tag">Android</span>
+          <span class="tag">Java</span>
+          <span class="tag">UI/UX</span>
+        </div>
+        <a href="https://github.com/Avinash200421194/PodcastPlus-NM2024TMID05887" target="_blank" class="link">View Project</a>
+      </div>
+      <div class="card">
+        <h3 class="ct">Payroll Management</h3>
+        <p class="cd">A complete system for calculating salaries, deductions, and payments.</p>
+        <div class="tech">
+          <span class="tag">Backend</span>
+          <span class="tag">Database</span>
+          <span class="tag">Finance</span>
+        </div>
+        <a href="https://github.com/Avinash200421194/PayrollManagement" target="_blank" class="link">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="pg">
+    <div id="profile" class="pc">
+      <h2 class="pt">About Me</h2>
+      <p class="ptxt">A passionate Computer Science student with a love for creating new solutions. I work with full-stack development and enjoy solving hard problems with clean, simple code. Always eager to learn new technologies and help with meaningful projects.</p>
+      <div class="traits">
+        <span class="trait">Problem Solver</span>
+        <span class="trait">Team Player</span>
+        <span class="trait">Quick Learner</span>
+      </div>
+    </div>
+
+    <div id="skills" class="sc">
+      <h2 class="skt">My Skills</h2>
+      <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">Javascript</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Form Section -->
+  <section id="login-form" class="form-section">
+    <h2>Welcome! Please Enter Your Info</h2>
+    <form id="visitorForm" class="form-box">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="text" id="company Name" placeholder="Company Name" required />
+      <button type="submit">Enter Portfolio</button>
+    </form>
+  </section>
+
+  <!-- Remark Section -->
+  <section id="remark-form" class="form-section">
+    <h2>Leave a Remark</h2>
+    <form id="remarkForm" class="form-box">
+      <textarea id="remark" placeholder="Type your feedback here..." required></textarea>
+      <button type="submit">Submit Remark</button>
+    </form>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="cc">
+      <h2 class="cct">Let's Connect!</h2>
+      <p class="ccp">I'm always open to discussing new opportunities and interesting projects</p>
+      <a href="mailto:avinashrajendran02@gmail.com" class="email">avinashrajendran02@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- 👇 Load JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
